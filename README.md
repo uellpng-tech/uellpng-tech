@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="left">Sou estudante de Tecnologia da Informação e atualmente curso o 1º ano do Técnico em Desenvolvimento de Sistemas na ETEC Sapopemba. Estudo tecnologia desde 2025, buscando constantemente ampliar meus conhecimentos por meio de estudos e projetos práticos. Atualmente, meu principal interesse é a área de cibersegurança, onde pretendo me especializar e desenvolver soluções cada vez mais seguras e eficientes.</p>
+<p data-importer="text" align="left">Sou estudante de Tecnologia da Informação e atualmente curso o 1º ano do Técnico em Desenvolvimento de Sistemas na ETEC Sapopemba. Estudo tecnologia desde 2025, buscando constantemente ampliar meus conhecimentos por meio de estudos e projetos práticos. Atualmente, meu principal interesse é a área de cibersegurança especificamente cyber cloud, onde pretendo me especializar e desenvolver soluções cada vez mais seguras e eficientes.</p>
 
 ###
 
